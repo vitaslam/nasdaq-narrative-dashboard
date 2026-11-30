@@ -1,1 +1,7 @@
-null
+{
+  "holder": "GPT",
+  "token": "gpt-weekly-20261130-0846-a7f3c2",
+  "purpose": "weekly freeze 2026-11-23, open 2026-11-30, publish cumulative offline dashboard",
+  "acquired_at": "2026-11-30T08:46:00+08:00",
+  "expires_at": "2026-11-30T09:31:00+08:00"
+}
